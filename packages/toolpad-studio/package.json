@@ -115,7 +115,7 @@
     "markdown-to-jsx": "7.7.0",
     "mime": "4.0.4",
     "monaco-editor": "0.52.0",
-    "mysql2": "3.11.4",
+    "mysql2": "3.25.0",
     "nanoid": "5.0.9",
     "node-fetch": "2.7.0",
     "node-fetch-har": "1.0.1",
